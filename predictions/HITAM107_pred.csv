@@ -1,0 +1,2 @@
+StudentID,Name,StudyHoursPerDay,AttendancePercentage,ExtraCurricular,Backlogs,CGPA,OverallInternalMarks,FinalResult,RiskLevel,ResultReason,Recommendation
+HITAM107,Gaurav,2.17,56,1,0,7.47,19,Fail,High,low attendance (<60%),"Attend remedials, meet mentor, improve study habits."

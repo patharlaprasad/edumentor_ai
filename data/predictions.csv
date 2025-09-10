@@ -1,0 +1,29 @@
+StudentID,Name,StudyHoursPerDay,AttendancePercentage,ExtraCurricular,Backlogs,CGPA,OverallInternalMarks,FinalResult,RiskLevel,ResultReason,Recommendation
+22E51A6666,Prasad,2.0,75,0,0,7.0,30,Pass,Low,Good CGPA & no backlogs,Great job! Keep up the momentum.
+22E51A6601,Rishikumar,6.0,90,1,0,9.0,39,Pass,Low,Good CGPA & no backlogs,Great job! Keep up the momentum.
+22e51a648,Varaprasad,5.47,93,1,3,9.38,38,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+6611 ,sreeja,5.9,85,1,1,9.0,38,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+22e51a6648,varaprasad,0.22,51,0,27,5.62,13,Fail,High,low CGPA; active backlogs; low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+123456,asdfgh,2.0,47,0,0,7.0,30,Fail,High,low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+22e51a6626,aravindp,2.0,75,1,5,7.8,39,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM101,Arjun,1.85,73,1,0,7.13,11,Pass,Low,Good CGPA & no backlogs,Great job! Keep up the momentum.
+HITAM102,Bhavana,1.32,81,1,5,4.51,14,Fail,High,low CGPA; active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM103,Chaitanya,2.24,84,1,4,5.38,35,Fail,High,low CGPA; active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM104,Divya,3.36,90,0,2,7.96,29,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM105,Eshan,5.81,83,0,0,6.33,24,Pass,Moderate,CGPA/backlogs need attention,"Strengthen weak areas, maintain attendance."
+HITAM106,Farida,4.54,50,1,5,5.34,26,Fail,High,low CGPA; active backlogs; low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+HITAM107,Gaurav,2.17,56,1,0,7.47,19,Fail,High,low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+HITAM108,Harini,1.47,77,0,0,8.48,13,Pass,Low,Good CGPA & no backlogs,Great job! Keep up the momentum.
+HITAM109,Ishaan,5.8,65,0,1,9.05,21,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM110,Jahnavi,3.9,83,1,1,4.51,38,Fail,High,low CGPA; active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM111,Kiran,0.65,58,0,3,8.17,23,Fail,High,active backlogs; low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+HITAM112,Lakshmi,1.63,62,1,2,8.56,30,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM113,Mohan,2.5,60,1,3,6.09,33,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM114,Nandini,2.69,99,1,4,9.24,28,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM115,Omkar,1.82,91,1,1,8.29,27,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM116,Pragati,2.56,69,1,2,5.54,37,Fail,High,low CGPA; active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM117,Rohit,1.18,55,1,4,7.69,22,Fail,High,active backlogs; low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+HITAM118,Sneha,1.91,75,0,5,5.3,17,Fail,High,low CGPA; active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM119,Tarun,3.9,84,1,3,6.96,32,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."
+HITAM120,Vaishnavi,3.38,51,1,2,9.28,30,Fail,High,active backlogs; low attendance (<60%),"Attend remedials, meet mentor, improve study habits."
+6611,sdfgh,2.47,75,1,36,7.35,30,Fail,High,active backlogs,"Attend remedials, meet mentor, improve study habits."

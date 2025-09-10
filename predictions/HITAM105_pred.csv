@@ -1,0 +1,2 @@
+StudentID,Name,StudyHoursPerDay,AttendancePercentage,ExtraCurricular,Backlogs,CGPA,OverallInternalMarks,FinalResult,RiskLevel,ResultReason,Recommendation
+HITAM105,Eshan,5.81,83,0,0,6.33,24,Pass,Moderate,CGPA/backlogs need attention,"Strengthen weak areas, maintain attendance."

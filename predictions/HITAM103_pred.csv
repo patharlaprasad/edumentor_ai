@@ -1,0 +1,2 @@
+StudentID,Name,StudyHoursPerDay,AttendancePercentage,ExtraCurricular,Backlogs,CGPA,OverallInternalMarks,FinalResult,RiskLevel,ResultReason,Recommendation
+HITAM103,Chaitanya,2.24,84,1,4,5.38,35,Fail,High,low CGPA; active backlogs,"Attend remedials, meet mentor, improve study habits."
